@@ -97,7 +97,7 @@ echo 'export PATH=$PATH:/usr/local/bin/' >> ~/.bashrc
 source ~/.bashrc
 
 # Clone repository
-git clone https://github.com/aws-samples/hbase-log-analysis-opensearch.git hbase-analysis
+git clone https://github.com/aws-samples/sample-emr-hbase-inconsistencies-detection-recovery-mcp-kiro.git hbase-analysis
 cd hbase-analysis
 
 # Run automated setup
@@ -122,7 +122,7 @@ chmod +x ./scripts/setup/automated-system-setup.sh
 sudo su - hadoop
 
 # Clone repository
-git clone https://github.com/aws-samples/hbase-log-analysis-opensearch.git hbase-analysis
+git clone https://github.com/aws-samples/sample-emr-hbase-inconsistencies-detection-recovery-mcp-kiro.git hbase-analysis
 cd hbase-analysis
 
 # Run collection wizard
