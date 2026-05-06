@@ -96,8 +96,8 @@ echo 'export PATH=$PATH:/usr/local/bin/' >> ~/.bashrc
 # Reload ~/.bashrc
 source ~/.bashrc
 
-# Clone repository
-git clone https://github.com/aws-samples/hbase-log-analysis-opensearch.git hbase-analysis
+# Fork and clone the source code repository on GitHub: sample-emr-hbase-inconsistencies-detection-recovery-mcp-kiro
+git clone https://github.com/YOUR_USERNAME/sample-emr-hbase-inconsistencies-detection-recovery-mcp-kiro.git hbase-analysis
 cd hbase-analysis
 
 # Run automated setup
@@ -121,8 +121,8 @@ chmod +x ./scripts/setup/automated-system-setup.sh
 # On EMR primary node
 sudo su - hadoop
 
-# Clone repository
-git clone https://github.com/aws-samples/hbase-log-analysis-opensearch.git hbase-analysis
+# Fork and clone the source code repository on GitHub: sample-emr-hbase-inconsistencies-detection-recovery-mcp-kiro
+git clone https://github.com/YOUR_USERNAME/sample-emr-hbase-inconsistencies-detection-recovery-mcp-kiro.git hbase-analysis
 cd hbase-analysis
 
 # Run collection wizard
